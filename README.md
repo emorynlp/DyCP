@@ -1,4 +1,4 @@
-## D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory
+## D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory [[Paper]](https://arxiv.org/pdf/2612.01976)
 > Nayoung Choi, Jonathan Zhang, Jinho D. Choi | Emory NLP Lab | Accepted to Findings of EACL 2027
 
 ### Overview
